@@ -1,7 +1,7 @@
 
-  # Spanish Language Practice App
+  # Roomies
 
-  This is a code bundle for Spanish Language Practice App. The original project is available at https://www.figma.com/design/SRjOLBklyfmwlQWsl96KEC/Spanish-Language-Practice-App.
+  This is a code bundle for Roomies. The original project is available at https://www.figma.com/design/SRjOLBklyfmwlQWsl96KEC/Spanish-Language-Practice-App.
 
   ## Running the code
 
